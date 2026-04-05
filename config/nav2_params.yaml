@@ -1,0 +1,33 @@
+amcl:
+  ros_parameters:
+    use_sim_time: true
+
+bt_navigator:
+  ros_parameters:
+    use_sim_time: true
+
+controller_server:
+  ros_parameters:
+    use_sim_time: true
+
+planner_server:
+  ros_parameters:
+    use_sim_time: true
+
+global_costmap:
+  global_costmap:
+    ros_parameters:
+      footprint: "[[0.5,0.4],[0.5,-0.4],[-0.5,-0.4],[-0.5,0.4]]"
+
+      inflation_layer:
+        inflation_radius: 0.5
+        cost_scaling_factor: 3.0
+
+local_costmap:
+  local_costmap:
+    ros_parameters:
+      footprint: "[[0.5,0.4],[0.5,-0.4],[-0.5,-0.4],[-0.5,0.4]]"
+
+      inflation_layer:
+        inflation_radius: 0.5
+        cost_scaling_factor: 3.0
